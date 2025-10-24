@@ -1,0 +1,33 @@
+name: pokecard_dex
+description: Una aplicación de lista infinita de Pokémon TCG.
+version: 1.0.0+1
+publish_to: none
+
+environment:
+  sdk: '>=3.0.0 <4.0.0' # Actualiza tu SDK si es necesario
+  flutter: '>=3.10.0' # Actualiza tu versión de Flutter si es necesario
+
+dependencies:
+  bloc: ^8.1.4
+  bloc_concurrency: ^0.2.5
+  dio: ^5.4.3+1
+  equatable: ^2.0.5
+  flutter:
+    sdk: flutter
+  flutter_bloc: ^8.1.5
+  flutter_localizations:
+    sdk: flutter
+  go_router: ^14.1.0
+  intl: 0.20.2
+  stream_transform: ^2.1.0
+
+dev_dependencies:
+  bloc_test: ^9.1.7
+  flutter_test:
+    sdk: flutter
+  mocktail: ^1.0.3
+  very_good_analysis: ^5.1.0
+
+flutter:
+  uses-material-design: true
+  generate: true
