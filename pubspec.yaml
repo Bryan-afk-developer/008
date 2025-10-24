@@ -8,13 +8,13 @@ environment:
   flutter: '>=3.10.0' # Actualiza tu versión de Flutter si es necesario
 
 dependencies:
-  bloc: ^8.1.4
-  bloc_concurrency: ^0.2.5
+  bloc: ^9.1.0
+  bloc_concurrency: ^0.3.0
   dio: ^5.4.3+1
   equatable: ^2.0.5
   flutter:
     sdk: flutter
-  flutter_bloc: ^8.1.5
+  flutter_bloc: ^9.1.1
   flutter_localizations:
     sdk: flutter
   go_router: ^14.1.0
@@ -22,7 +22,7 @@ dependencies:
   stream_transform: ^2.1.0
 
 dev_dependencies:
-  bloc_test: ^9.1.7
+  bloc_test: ^10.0.0
   flutter_test:
     sdk: flutter
   mocktail: ^1.0.3
